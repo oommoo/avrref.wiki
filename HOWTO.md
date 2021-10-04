@@ -2,6 +2,19 @@
 
 # git
 
+Just for kicks, here is how the github project was populated from a local directory of bits generated from android studio.
+
+```
+$  git init
+$  git add .
+$  git remote add origin git@github.com:oommoo/avrref.git
+$  git status
+$  git commit -m "Initial version with blank activity" 
+$  git branch -M main
+$  git push -u origin main
+
+```
+
 # languages
 
 ## java
