@@ -14,6 +14,27 @@ $  git branch -M main
 $  git push -u origin main
 
 ```
+After adding a README file, this was required to refresh my local repository . . . 
+
+```
+bancroft@farmres:~/src/avrref$ git pull
+Warning: Permanently added the RSA host key for IP address '140.82.114.4' to the list of known hosts.
+remote: Enumerating objects: 4, done.
+remote: Counting objects: 100% (4/4), done.
+remote: Compressing objects: 100% (3/3), done.
+remote: Total 3 (delta 1), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 918 bytes | 918.00 KiB/s, done.
+From github.com:oommoo/avrref
+   c45d334..6af1baa  main       -> origin/main
+Updating c45d334..6af1baa
+Fast-forward
+ README.md | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+ create mode 100644 README.md
+
+
+```
+
 
 # languages
 
