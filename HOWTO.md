@@ -53,7 +53,9 @@ OpenJDK 64-Bit Server VM (build 11.0.11+9-Ubuntu-0ubuntu2.20.04, mixed mode, sha
 ```
 In the discord channel, Dean indicated that he is going to try _ Oracle OpenJDK 17.0_ . . . 
 
-Also of note setting up Unity was a process of setting up Unity Hub and then installing the 
+# Unity Game/App Engine
+
+Unity was choosen for it's native Augmented Reality Core Functionality. The Unity SDK is easily [installed](https://docs.unity3d.com/Manual/GettingStartedInstallingUnity.html) via Unity Hub and the associated Android and iOS modules. Also of note setting up Unity was a process of setting up Unity Hub and then installing the 
 appropriate modules in the Unity Editor. Checkout this [Adding modules to the Unity Editor](https://docs.unity3d.com/Manual/GettingStartedAddingEditorComponents.html) Documentation Page.
 
 
