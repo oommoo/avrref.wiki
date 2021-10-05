@@ -51,6 +51,10 @@ openjdk version "11.0.11" 2021-04-20
 OpenJDK Runtime Environment (build 11.0.11+9-Ubuntu-0ubuntu2.20.04)
 OpenJDK 64-Bit Server VM (build 11.0.11+9-Ubuntu-0ubuntu2.20.04, mixed mode, sharing)
 ```
-In the discord channel, Dean indicated that `e is going to try _ Oracle OpenJDK 17.0_ . . . 
+In the discord channel, Dean indicated that he is going to try _ Oracle OpenJDK 17.0_ . . . 
+
+Also of note setting up Unity was a process of setting up Unity Hub and then installing the 
+appropriate modules in the Unity Editor. Checkout this (Adding modules to the Unity Editor)[https://docs.unity3d.com/Manual/GettingStartedAddingEditorComponents.html] Documentation Page.
+
 
 
